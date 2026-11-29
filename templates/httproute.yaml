@@ -15,7 +15,10 @@ metadata:
 spec:
   parentRefs:
     - name: shared-gateway
-      sectionName: roadmap-b-hero-rehab-https
+      # The listener and the hostname must agree: a route only attaches to a
+      # listener whose hostname covers it (roadmap.b.hero.rehab, or any one
+      # label under *.john2143.com for previews).
+      sectionName: {{ .Values.listener }}
   hostnames:
     - "{{ .Values.host }}"
   rules:
