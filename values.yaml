@@ -8,9 +8,15 @@ config: ""
 # the page is empty and the pod stays unready until the first good refresh.
 baked: true
 namespace: timestone-roadmap
-# Served through shared-gateway's roadmap-b-hero-rehab-https listener; the
-# certificate lives in 2143-Labs/argo workloads/gateway.
+# Served through the `listener` below; the certificate lives in 2143-Labs/argo
+# workloads/gateway. `host` must be covered by that listener's hostname.
 host: roadmap.b.hero.rehab
+# Gateway listener the HTTPRoute attaches to. The stock listener serves one
+# hostname (roadmap.b.hero.rehab); per-PR previews use the *.john2143.com
+# wildcard listener instead, because the b.hero.rehab certificate covers that
+# single name and a wildcard certificate needs DNS-01, which has no zone
+# selector for b.hero.rehab.
+listener: roadmap-b-hero-rehab-https
 # HTTPRoute name; it lives in `default` so the class-A middlewares resolve.
 routeName: timestone-roadmap
 image:
