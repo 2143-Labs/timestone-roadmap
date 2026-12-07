@@ -36,6 +36,10 @@ vikunja:
   # OpenBao key (consumers mount) holding {"hash": "<link share hash>"}. Empty = no
   # ExternalSecret, the sidecar fails every run, and the baked page serves.
   shareKey: ""
+  # ClusterSecretStore the share ExternalSecret reads from.
+  shareStore: openbao
+  # ServiceAccount ESO authenticates with here (eso-shared-<domain>). Empty = none.
+  shareServiceAccount: ""
 # Anubis bot challenge in front of the page (templates/anubis.yaml). false = the
 # route points straight at the page again.
 anubis:
