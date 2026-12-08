@@ -269,6 +269,14 @@ class Render(unittest.TestCase):
                      ('id="not-planned"', 'id="shipped"'), ('id="shipped"', 'id="history"')):
             self.assertLess(page.index(a), page.index(b))
 
+    def test_self_contained_and_script_free(self):
+        page = quiet(build.render, render_cfg(), snapshot())
+        self.assertNotIn("<script", page)
+        self.assertNotIn("src=", page)
+        self.assertNotIn("<link ", page)
+        self.assertNotIn("@import", page)
+        self.assertIn('@media (prefers-color-scheme: light)', page)
+
     def test_jump_bar_counts_every_block(self):
         page = quiet(build.render, render_cfg(), snapshot())
         nav = page[page.index('<nav class="jump">'):page.index("</nav>", page.index('<nav class="jump">'))]
@@ -455,6 +463,38 @@ class Render(unittest.TestCase):
         board["schema"] = 1
         with self.assertRaises(SystemExit), contextlib.redirect_stderr(io.StringIO()):
             build.render(cfg, board)
+
+
+class BoardWords(unittest.TestCase):
+    """The board's `Words` card restates a phrase the page already uses."""
+
+    def render_with(self, cards):
+        board = snapshot()
+        board["page"] = dict(board["page"], words=cards)
+        err = io.StringIO()
+        with contextlib.redirect_stderr(err):
+            page = build.render(render_cfg(), board)
+        return page, err.getvalue()
+
+    def test_board_words_override_config(self):
+        page, err = self.render_with({"open": "{n} offen"})
+        self.assertIn("<small>1 offen · 0 fixed</small>", page)
+        self.assertEqual(err, "")
+
+    def test_unknown_word_key_is_ignored(self):
+        page, err = self.render_with({"nope": "x"})
+        self.assertIn("warn: word card 'nope' is not a phrase the page uses; ignored", err)
+        self.assertIn("<small>1 open · 0 fixed</small>", page)
+
+    def test_placeholder_mismatch_is_ignored(self):
+        page, err = self.render_with({"open": "{count} open"})
+        self.assertIn("needs placeholders the page cannot fill; ignored", err)
+        self.assertIn("<small>1 open · 0 fixed</small>", page)
+
+    def test_empty_word_is_ignored(self):
+        page, err = self.render_with({"open": "   "})
+        self.assertIn("word card 'open' is empty; ignored", err)
+        self.assertIn("<small>1 open · 0 fixed</small>", page)
 
 
 class ConfigWords(unittest.TestCase):
@@ -856,6 +896,23 @@ class ExportPage(unittest.TestCase):
         data["tasks"].append(task(52, "Source", labels=[LINE], desc="no url here",
                                   rel=rel(parenttask=[50])))
         return cfg, data
+
+    def words_board(self):
+        cfg, data = small_board()
+        data["tasks"].append(task(60, "Words", labels=[BOX], rel=rel(subtask=[61, 62, 63])))
+        data["box_view"].append(box_item(60, 300, 6))
+        data["tasks"].append(task(61, "open", desc="{n} offen"))
+        data["tasks"].append(task(62, "Latest Release", desc="neueste {tag}"))
+        data["tasks"].append(task(63, "open", desc="duplicate"))
+        return cfg, data
+
+    def test_words_card_reaches_the_snapshot(self):
+        cfg, data = self.words_board()
+        with tempfile.TemporaryDirectory() as d:
+            out, err = run_export(cfg, data, d)
+        self.assertEqual(out["page"]["words"],
+                         {"open": "{n} offen", "latest_release": "neueste {tag}"})
+        self.assertIn("warn: word card 63 repeats phrase 'open'", err)
 
     def test_page_keys_and_links(self):
         cfg, data = self.page_board()

@@ -101,6 +101,17 @@ ul.lines{margin:.4rem 0 0;padding:0;list-style:none}
 .plain li{margin:.3rem 0}
 footer{margin-top:2.5rem;padding:1.2rem 0 2rem;border-top:1px solid var(--edge);color:var(--muted);font-size:.9rem}
 @supports not selector(:has(a)){label.chip,label.lv{pointer-events:none}}
+/* Light scheme: follows the OS preference; the page stays script-free. Accents
+   are darkened so level and state words keep contrast on a pale background. */
+@media (prefers-color-scheme: light){
+:root{color-scheme:light;--bg:#f6f7fa;--panel:#fff;--card:#eef1f6;--edge:#d5dae2;--text:#171a20;--soft:#3a404a;--muted:#5d6673;--link:#1d4ed8}
+.hero{background:radial-gradient(60rem 18rem at 0 0,rgba(37,99,235,.10) 0,transparent 70%)}
+.jump{background:rgba(246,247,250,.92)}
+.banner{background:#fff4d6;color:#5c4708;border-left-color:#b7791f}
+.s-now{--c:#0b62c4}.s-open{--c:#5d6673}.s-verifying{--c:#9a6700}.s-done{--c:#1b7f3a}.s-no{--c:#c02a1f}
+.l-ready{--c:#1b7f3a}.l-playable{--c:#4f7a1c}.l-desync{--c:#9a6700}.l-crash{--c:#c02a1f}.l-untested{--c:#5d6673}
+.lanes .ln.s-done{opacity:.65}
+}
 @media print{:root{--bg:#fff;--panel:#fff;--card:#fff;--edge:#bbb;--text:#000;--soft:#222;--muted:#555;--link:#000}.jump{display:none}.hero{background:none}.banner{background:none;color:#000}.lanes{display:block}}
 .plan:has(.stf:checked) .ln{display:none}
 .plan:has(.stf:checked) .box{display:none}

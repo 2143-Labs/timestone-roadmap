@@ -363,6 +363,22 @@ def export(cfg, data, releases, latest, releases_etag=None):
                     warn(f"type card {lid} repeats type '{word}'; skipped")
                 else:
                     types[word] = None if val in ("", "none") else val
+        elif key == "words":
+            # Connecting phrases (open/fixed counts, the stamp, confirming
+            # suffixes) as board text. build.py applies them over config `words`.
+            found = {}
+            for lid in sorted(rel(t, "subtask")):
+                card = idx[lid]
+                name = re.sub(r"\s+", "_", (card.get("title") or "").strip().lower())
+                text = plain(card.get("description"))
+                if not name or not text:
+                    warn(f"word card {lid} needs a phrase key as its title and plain text as its description; skipped")
+                elif name in found:
+                    warn(f"word card {lid} repeats phrase '{name}'; skipped")
+                else:
+                    found[name] = text
+            if found:
+                page["words"] = found
         elif key in PLAIN_PAGE_KEYS + ("characters_banner",):
             value = plain(t.get("description"))
             if value is None:

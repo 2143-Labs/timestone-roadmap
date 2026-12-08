@@ -16,7 +16,8 @@ and the guards; `tools/build.py` holds no prose.
   board content: the legend wording, the size words and `words` (the `Last updated`
   stamp, `{size} job`, the two `confirming` suffixes and the `open` / `fixed` /
   `awaiting confirmation` counters on character tiles). Ids are stable; column and
-  label *names* are not used.
+  label *names* are not used. A `Words` page-text box can restate any of those
+  phrases on the board; the config stays the fallback (see "Page text" below).
 - `tools/export_board.py` reads the project through a read-only link share and writes
   a trimmed snapshot (`data/board.json`, schema 2): the published boxes and lines with
   their text, the state flags, the character grid, release tags and two counts. Card
@@ -46,7 +47,9 @@ host is covered: the lobby join links on `mm.b.hero.rehab` are not behind Anubis
 ## What the page shows
 
 One self-contained HTML file, no script; the filters are CSS checkboxes (`:has()`),
-and a browser without `:has()` simply shows everything.
+and a browser without `:has()` simply shows everything. The colour scheme follows the
+operating system: dark by default, a light palette under `prefers-color-scheme: light`,
+and a print stylesheet that forces white.
 
 - **Header**: `Title`, `Tagline`, the `Links` as buttons, `Goal`, `Notice`, and the
   `Last updated` stamp, whose latest release links to its changelog entry.
@@ -105,6 +108,11 @@ Nothing on the page is edited in git. Two Kanban/list views of project 19 do the
   (title = level key, description = `<mark> | <label> | <caption>`), and `Types`,
   whose subtasks map one `**Type:**` word to a level (title = the word, description =
   the level key, or `none` to leave the word uncounted). Their subtasks need no label.
+  A `Words` box is optional: its subtasks restate the connecting phrases, title = the
+  phrase key (`open`, `fixed`, `awaiting`, `size`, `updated`, `latest_release`,
+  `in_release`, `fix_released`), description = the new text. A card may not invent a
+  key or change which `{placeholders}` a phrase fills; either is warned about and
+  ignored, and the config value stays.
 - **Characters** are the cards wearing `Public: character`; their subtasks are their
   issues, and the word after `**Type:**` picks the level through `Types`. A card with
   `Public: ready` is Tournament-ready whatever its issues say; a card with no ranked
