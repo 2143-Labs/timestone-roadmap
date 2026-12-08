@@ -277,6 +277,12 @@
      "id": 1503,
      "needs_repro": false,
      "type": null
+    },
+    {
+     "done": true,
+     "id": 3209,
+     "needs_repro": false,
+     "type": "crash"
     }
    ],
    "name": "Chris",
@@ -449,6 +455,12 @@
      "id": 1482,
      "needs_repro": false,
      "type": null
+    },
+    {
+     "done": false,
+     "id": 3216,
+     "needs_repro": false,
+     "type": "crash"
     }
    ],
    "name": "Doctor Doom",
@@ -482,9 +494,9 @@
      "type": "crash"
     },
     {
-     "done": false,
+     "done": true,
      "id": 604,
-     "needs_repro": true,
+     "needs_repro": false,
      "type": "desync"
     },
     {
@@ -811,6 +823,12 @@
      "id": 463,
      "needs_repro": false,
      "type": "verify"
+    },
+    {
+     "done": false,
+     "id": 3226,
+     "needs_repro": false,
+     "type": "state"
     }
    ],
    "name": "Hsien-Ko",
@@ -1327,6 +1345,12 @@
      "id": 2573,
      "needs_repro": false,
      "type": "verify"
+    },
+    {
+     "done": true,
+     "id": 3208,
+     "needs_repro": false,
+     "type": "desync"
     }
    ],
    "name": "Rocket Raccoon",
@@ -1583,7 +1607,7 @@
      "type": null
     },
     {
-     "done": false,
+     "done": true,
      "id": 2690,
      "needs_repro": false,
      "type": "desync"
@@ -1955,10 +1979,10 @@
    "ready": false
   }
  ],
- "exported_at": "2026-11-27T07:15Z",
+ "exported_at": "2026-12-08T02:45Z",
  "latest_release": {
-  "date": "2026-11-25",
-  "tag": "v0.6.9"
+  "date": "2026-12-07",
+  "tag": "v0.6.69"
  },
  "levels": [
   {
@@ -2016,6 +2040,11 @@
   "title": "Timestone roadmap"
  },
  "releases": [
+  "v0.6.69",
+  "v0.6.67",
+  "v0.6.12",
+  "v0.6.11",
+  "v0.6.10",
   "v0.6.9",
   "v0.6.8",
   "v0.6.7",
@@ -2059,7 +2088,7 @@
   "v0.2.7-dev-pr1",
   "v0.2.4-dev-pr1"
  ],
- "releases_etag": "W/\"a171763647c5a333617c793106102825748cf53d5dcb6bc37bc8c1e919d34c67\"",
+ "releases_etag": "W/\"7de567f69623ba9c11018d35b8c1b418f76bb59b1bb2cbd3b3ea31e11635359a\"",
  "schema": 2,
  "sections": [
   {
@@ -2156,6 +2185,444 @@
        "not_confirming": false,
        "release": null,
        "text": "Stability hardening under the hood: memory use, crash guards, and a fallback when the graphics mode fails"
+      },
+      {
+       "cards": [
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        }
+       ],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3279,
+       "not_confirming": true,
+       "release": null,
+       "text": "Crashes when a projectile is reflected, cut or cancelled by another move: reflectors, Doom's missiles and beams, Sentinel's drones"
+      },
+      {
+       "cards": [
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        }
+       ],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3280,
+       "not_confirming": true,
+       "release": null,
+       "text": "Desyncs, crashes and freezes around changing teams, restarting and rematches"
+      },
+      {
+       "cards": [
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        }
+       ],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3281,
+       "not_confirming": true,
+       "release": null,
+       "text": "Freezes and black screens at match start or mid-match"
+      },
+      {
+       "cards": [
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        }
+       ],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3282,
+       "not_confirming": true,
+       "release": null,
+       "text": "Stage-specific problems: Island, Asgard, and random-number desyncs on other stages"
+      },
+      {
+       "cards": [
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        }
+       ],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3283,
+       "not_confirming": true,
+       "release": null,
+       "text": "Odd match states: a K.O. that does not end the match, combo counters resetting, assists entering at the wrong time"
+      },
+      {
+       "cards": [
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        }
+       ],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3284,
+       "not_confirming": true,
+       "release": null,
+       "text": "Effects and characters that turn invisible, linger or appear twice after a rewind, where no single character is to blame"
+      },
+      {
+       "cards": [
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        }
+       ],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3285,
+       "not_confirming": true,
+       "release": null,
+       "text": "Other reported crashes still being pinned down: random teams, opening throws, a device unplugged mid-game"
+      },
+      {
+       "cards": [
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        }
+       ],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3288,
+       "not_confirming": true,
+       "release": null,
+       "text": "Joining that fails or drops: handshake errors, VPNs, friends-only lobbies not showing, a lobby closing when a player leaves"
+      },
+      {
+       "cards": [
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        }
+       ],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3289,
+       "not_confirming": true,
+       "release": null,
+       "text": "More rollback or waiting than the connection should need, and rollback that hits only one side"
+      },
+      {
+       "cards": [
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        }
+       ],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3290,
+       "not_confirming": true,
+       "release": null,
+       "text": "High relay ping in some regions, and a lobby-list ping estimate that is off"
       }
      ],
      "size": "large",
@@ -2167,6 +2634,14 @@
      "lines": [
       {
        "cards": [
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
         {
          "done": false,
          "needs_repro": false
@@ -2185,6 +2660,14 @@
         {
          "done": false,
          "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
         }
        ],
        "confirming": false,
@@ -2194,6 +2677,68 @@
        "not_confirming": false,
        "release": null,
        "text": "Effects costing more to rewind than they used to"
+      },
+      {
+       "cards": [
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        }
+       ],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3286,
+       "not_confirming": true,
+       "release": null,
+       "text": "Slowdown tied to particular characters and moves, such as Morrigan's Astral Vision, Dark Phoenix and Zero's charged Buster"
+      },
+      {
+       "cards": [
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        }
+       ],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3287,
+       "not_confirming": true,
+       "release": null,
+       "text": "Stutter that depends on the PC setup: fullscreen or windowed, recording tools, a minimised window, the Direct3D 9Ex mode"
       }
      ],
      "size": "large",
@@ -2330,21 +2875,6 @@
        "not_confirming": true,
        "release": null,
        "text": "Wired or Wi-Fi connection icon in game (network stats are on the Settings screen)"
-      },
-      {
-       "cards": [
-        {
-         "done": false,
-         "needs_repro": true
-        }
-       ],
-       "confirming": false,
-       "date": null,
-       "done": false,
-       "id": 2805,
-       "not_confirming": true,
-       "release": null,
-       "text": "Discord Rich Presence: show your room and match in Discord, with an on/off setting. Built and being updated for v0.6.9; not in a release yet"
       }
      ],
      "size": "medium",
@@ -2375,7 +2905,7 @@
        "id": 2806,
        "not_confirming": false,
        "release": null,
-       "text": "Save a match as a replay file and watch it again from the Gallery menu"
+       "text": "Watch a saved match again from a REPLAYS menu in the lobby. Every online game has been recorded to the TimestoneReplays folder since v0.6.12; the menu stays hidden until playback is tested"
       }
      ],
      "size": "large",
@@ -2495,7 +3025,11 @@
        "cards": [
         {
          "done": false,
-         "needs_repro": false
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": true
         }
        ],
        "confirming": false,
@@ -2511,6 +3045,14 @@
         {
          "done": false,
          "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": false
         }
        ],
        "confirming": false,
@@ -2570,7 +3112,7 @@
        "cards": [
         {
          "done": false,
-         "needs_repro": false
+         "needs_repro": true
         }
        ],
        "confirming": false,
@@ -2580,6 +3122,60 @@
        "not_confirming": false,
        "release": null,
        "text": "Steam Deck: external controller order and player 2 input"
+      },
+      {
+       "cards": [
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        }
+       ],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3291,
+       "not_confirming": true,
+       "release": null,
+       "text": "Keyboard and focus quirks: left and right pressed together, the dash macro eating Up, hotkeys firing while you type elsewhere, pads ignored when the window is not focused"
+      },
+      {
+       "cards": [
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        }
+       ],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3292,
+       "not_confirming": true,
+       "release": null,
+       "text": "Inputs dropped or stuck mid-session: blocks and pushblocks failing, buttons read as held, controls dying after about an hour"
       }
      ],
      "size": "medium",
@@ -2665,21 +3261,6 @@
      "blurb": null,
      "id": 2769,
      "lines": [
-      {
-       "cards": [
-        {
-         "done": false,
-         "needs_repro": true
-        }
-       ],
-       "confirming": false,
-       "date": null,
-       "done": false,
-       "id": 2823,
-       "not_confirming": false,
-       "release": null,
-       "text": "Portraits and health bars follow the team order"
-      },
       {
        "cards": [
         {
@@ -2791,6 +3372,22 @@
         {
          "done": false,
          "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": false
         }
        ],
        "confirming": false,
@@ -2810,6 +3407,14 @@
         {
          "done": false,
          "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": false
         }
        ],
        "confirming": false,
@@ -2824,16 +3429,221 @@
        "cards": [
         {
          "done": false,
-         "needs_repro": true
+         "needs_repro": false
         }
        ],
        "confirming": false,
        "date": null,
        "done": false,
-       "id": 2832,
+       "id": 3274,
        "not_confirming": false,
        "release": null,
-       "text": "A fighting-game-style launcher look: portraits, colour dots, theme"
+       "text": "Character and team lists in alphabetical order, with a search box"
+      },
+      {
+       "cards": [
+        {
+         "done": false,
+         "needs_repro": false
+        }
+       ],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3275,
+       "not_confirming": false,
+       "release": null,
+       "text": "On-screen display and Escape menu that scale on 4K screens"
+      },
+      {
+       "cards": [
+        {
+         "done": false,
+         "needs_repro": false
+        }
+       ],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3276,
+       "not_confirming": false,
+       "release": null,
+       "text": "A timeout percentage and match-data readout during a match"
+      },
+      {
+       "cards": [
+        {
+         "done": false,
+         "needs_repro": false
+        }
+       ],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3268,
+       "not_confirming": false,
+       "release": null,
+       "text": "A warning when both players pick the same character and colour"
+      },
+      {
+       "cards": [
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        }
+       ],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3269,
+       "not_confirming": false,
+       "release": null,
+       "text": "Choose which side you play on, or swap teams between the two sides"
+      },
+      {
+       "cards": [
+        {
+         "done": false,
+         "needs_repro": false
+        }
+       ],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3270,
+       "not_confirming": false,
+       "release": null,
+       "text": "Team-size rulesets: one character each or two, and matches where each player controls one character"
+      },
+      {
+       "cards": [
+        {
+         "done": false,
+         "needs_repro": false
+        }
+       ],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3271,
+       "not_confirming": false,
+       "release": null,
+       "text": "Heroes and Heralds: the mode itself, or its cards as a room option"
+      },
+      {
+       "cards": [
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        }
+       ],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3272,
+       "not_confirming": true,
+       "release": null,
+       "text": "More for team presets: import and export, favourites, more than three reserves, and the preset name under your name"
+      },
+      {
+       "cards": [
+        {
+         "done": false,
+         "needs_repro": false
+        }
+       ],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3273,
+       "not_confirming": false,
+       "release": null,
+       "text": "A tournament news panel in the online menu"
+      },
+      {
+       "cards": [
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": true
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        }
+       ],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3293,
+       "not_confirming": true,
+       "release": null,
+       "text": "Sound problems: music carrying over or differing between players, doubled or missing effects, audio cutting out"
+      },
+      {
+       "cards": [
+        {
+         "done": false,
+         "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
+        }
+       ],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3294,
+       "not_confirming": true,
+       "release": null,
+       "text": "Other programs getting in the way: Steam messages and screenshots, graphics-driver overlays, Medal, Borderless Gaming"
+      },
+      {
+       "cards": [
+        {
+         "done": false,
+         "needs_repro": false
+        }
+       ],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3295,
+       "not_confirming": true,
+       "release": null,
+       "text": "Linux and Proton: the game hanging on exit"
       }
      ],
      "size": "medium",
@@ -2982,6 +3792,21 @@
        "not_confirming": false,
        "release": null,
        "text": "A public winner-stays-on broadcast"
+      },
+      {
+       "cards": [
+        {
+         "done": false,
+         "needs_repro": false
+        }
+       ],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3296,
+       "not_confirming": true,
+       "release": null,
+       "text": "Spectating: the wrong player name can show after switching setups"
       }
      ],
      "size": "medium",
@@ -3109,6 +3934,10 @@
         {
          "done": false,
          "needs_repro": false
+        },
+        {
+         "done": false,
+         "needs_repro": false
         }
        ],
        "confirming": false,
@@ -3135,16 +3964,6 @@
      "blurb": null,
      "id": 2774,
      "lines": [
-      {
-       "cards": [],
-       "confirming": false,
-       "date": "2026-05-24",
-       "done": false,
-       "id": 2849,
-       "not_confirming": false,
-       "release": null,
-       "text": "First working rewind"
-      },
       {
        "cards": [],
        "confirming": false,
@@ -3194,6 +4013,36 @@
        "not_confirming": false,
        "release": "v0.6.2",
        "text": "Both players share one frame clock with a fixed 8-frame rollback window"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3236,
+       "not_confirming": false,
+       "release": "v0.6.10",
+       "text": "Rewound frames no longer read the buttons you are holding right now, and matches with many different projectiles and effects no longer abort"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3237,
+       "not_confirming": false,
+       "release": "v0.6.69",
+       "text": "Ownership checks for rewound effects are back, after two crashes traced to them"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": "2026-05-24",
+       "done": false,
+       "id": 2849,
+       "not_confirming": false,
+       "release": null,
+       "text": "First working rewind"
       }
      ],
      "size": null,
@@ -3242,6 +4091,76 @@
        "not_confirming": false,
        "release": "v0.3.22",
        "text": "Controllers end up in the right player slot"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3258,
+       "not_confirming": false,
+       "release": "v0.6.10",
+       "text": "Player 1's input is read from every connected pad, not just the first"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3239,
+       "not_confirming": false,
+       "release": "v0.6.12",
+       "text": "Network stats say RELAY or DIRECT, how the match reaches the other player"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3238,
+       "not_confirming": false,
+       "release": "v0.6.12",
+       "text": "A controller the game opens twice is read once, and quick presses between two frames are kept"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3240,
+       "not_confirming": false,
+       "release": "v0.6.67",
+       "text": "The opponent's input is read again as soon as the frame starts, and controller changes are sent ahead as predictions"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3243,
+       "not_confirming": false,
+       "release": "v0.6.69",
+       "text": "Leaving through MAIN MENU or Return to Lobby tells the opponent you left instead of showing a lost connection"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3242,
+       "not_confirming": false,
+       "release": "v0.6.69",
+       "text": "Character select follows your controller to whichever pad slot it is on"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3241,
+       "not_confirming": false,
+       "release": "v0.6.69",
+       "text": "Automatic input delay is one step lower, with none under 50 ms ping; a late input also replays the earlier frames it disproves"
       }
      ],
      "size": null,
@@ -3340,6 +4259,81 @@
        "not_confirming": false,
        "release": "v0.6.9",
        "text": "Set score display (Settings screen and F4) and improved RANDOM ALL picks"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3259,
+       "not_confirming": false,
+       "release": "v0.6.10",
+       "text": "Leaving a lobby puts the list cursor back on the lobby you left"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3244,
+       "not_confirming": false,
+       "release": "v0.6.11",
+       "text": "The game says why a lobby could not be created"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3245,
+       "not_confirming": false,
+       "release": "v0.6.12",
+       "text": "CHARACTER SELECT ONLY in the host's advanced settings, a rotation that can keep one seat on, and a score preview in lobby settings"
+      },
+      {
+       "cards": [
+        {
+         "done": true,
+         "needs_repro": false
+        }
+       ],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 2805,
+       "not_confirming": false,
+       "release": "v0.6.12",
+       "text": "Discord Rich Presence: your room and match show in Discord, on by default on Windows, with an on/off setting in the lobby and the launcher"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3248,
+       "not_confirming": false,
+       "release": "v0.6.69",
+       "text": "The 10 preset teams also work in the game's own arcade and training character select"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3247,
+       "not_confirming": false,
+       "release": "v0.6.69",
+       "text": "The room-match result screen has the game's 15 second countdown"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3246,
+       "not_confirming": false,
+       "release": "v0.6.69",
+       "text": "Steam's text filter on other players' names, lobby names and chat, with a Chat Filter setting"
       }
      ],
      "size": null,
@@ -3349,16 +4343,6 @@
      "blurb": null,
      "id": 2777,
      "lines": [
-      {
-       "cards": [],
-       "confirming": false,
-       "date": null,
-       "done": false,
-       "id": 2868,
-       "not_confirming": false,
-       "release": "v0.6.0",
-       "text": "Watch matches live, and join mid-match"
-      },
       {
        "cards": [],
        "confirming": false,
@@ -3408,6 +4392,26 @@
        "not_confirming": false,
        "release": "v0.6.9",
        "text": "Spectators load alongside players, leave the result screen with them, and get a customizable overlay (full, compact or off) plus pad/keyboard spectate shortcuts"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3249,
+       "not_confirming": false,
+       "release": "v0.6.12",
+       "text": "Spectators follow a restart from the winner's pose, and a match's first game carries the players' voices, auto super jump and control type"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 2868,
+       "not_confirming": false,
+       "release": "v0.6.0",
+       "text": "Watch matches live, and join mid-match"
       }
      ],
      "size": null,
@@ -3466,6 +4470,16 @@
        "not_confirming": false,
        "release": "v0.6.7",
        "text": "Doctor Strange's Graces restored on rollback"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3250,
+       "not_confirming": false,
+       "release": "v0.6.12",
+       "text": "Rocket Raccoon's ground oil no longer disappears after a rewind"
       }
      ],
      "size": null,
@@ -3475,6 +4489,21 @@
      "blurb": null,
      "id": 2779,
      "lines": [
+      {
+       "cards": [
+        {
+         "done": true,
+         "needs_repro": false
+        }
+       ],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 2823,
+       "not_confirming": false,
+       "release": "v0.5.0",
+       "text": "Portraits and health bars follow the team order"
+      },
       {
        "cards": [],
        "confirming": false,
@@ -3544,6 +4573,31 @@
        "text": "Direct3D 9Ex graphics mode"
       },
       {
+       "cards": [
+        {
+         "done": false,
+         "needs_repro": true
+        }
+       ],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 2832,
+       "not_confirming": false,
+       "release": "v0.6.4",
+       "text": "A fighting-game-style launcher look: portraits, colour dots, theme"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 2886,
+       "not_confirming": false,
+       "release": "v0.6.7",
+       "text": "Installer that finds the game in Steam, for Windows, Linux and Steam Deck"
+      },
+      {
        "cards": [],
        "confirming": false,
        "date": null,
@@ -3558,10 +4612,60 @@
        "confirming": false,
        "date": null,
        "done": false,
-       "id": 2886,
+       "id": 3257,
        "not_confirming": false,
-       "release": "v0.6.7",
-       "text": "Installer that finds the game in Steam, for Windows, Linux and Steam Deck"
+       "release": "v0.6.10",
+       "text": "An out-of-memory frame no longer closes the game, and memory is logged at each boot and lobby return"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3260,
+       "not_confirming": false,
+       "release": "v0.6.12",
+       "text": "The installer and updater check a download in memory and say why it failed"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3253,
+       "not_confirming": false,
+       "release": "v0.6.12",
+       "text": "Startup claims its memory before a d3d9.dll in the game folder can take it"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3251,
+       "not_confirming": false,
+       "release": "v0.6.12",
+       "text": "A repaint of the window no longer presents from the window thread, and a refused frame is skipped instead of closing the game"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3252,
+       "not_confirming": false,
+       "release": "v0.6.67",
+       "text": "Compressed release ZIPs are unpacked by one shared reader that checks every file's CRC"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3254,
+       "not_confirming": false,
+       "release": "v0.6.69",
+       "text": "After a launch that never reached the menu, the next start checks for a newer release first and offers it"
       }
      ],
      "size": null,
@@ -3610,6 +4714,26 @@
        "not_confirming": false,
        "release": "v0.6.9",
        "text": "Cleaner logs with machine, controller, route and per-game rollback summaries"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3255,
+       "not_confirming": false,
+       "release": "v0.6.12",
+       "text": "The log says where the time went when the picture stands still or the game waits for the opponent's input"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3256,
+       "not_confirming": false,
+       "release": "v0.6.69",
+       "text": "The crash message asks for the log in the bug-report channel, and crash reports and the memory line carry more detail"
       }
      ],
      "size": null,
@@ -3702,6 +4826,16 @@
        "confirming": false,
        "date": null,
        "done": false,
+       "id": 3261,
+       "not_confirming": false,
+       "release": null,
+       "text": "2026-11-20: v0.6.4: room presets, stage picks and the spectator overlay"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
        "id": 2898,
        "not_confirming": false,
        "release": null,
@@ -3746,6 +4880,46 @@
        "not_confirming": false,
        "release": null,
        "text": "2026-11-25: v0.6.9: Settings screen, short lobby links, spectator overlay and score display"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3262,
+       "not_confirming": false,
+       "release": null,
+       "text": "2026-11-27: v0.6.10 and v0.6.11: rollback and input fixes, clearer lobby errors"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3263,
+       "not_confirming": false,
+       "release": null,
+       "text": "2026-12-04: v0.6.12: Discord Rich Presence, CHARACTER SELECT ONLY, every online match recorded"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3264,
+       "not_confirming": false,
+       "release": null,
+       "text": "2026-12-05: v0.6.67: input timing rework"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3265,
+       "not_confirming": false,
+       "release": null,
+       "text": "2026-12-07: v0.6.69: chat filter, retuned input delay, fuller crash reports"
       }
      ],
      "size": null,
@@ -3774,6 +4948,16 @@
        "not_confirming": false,
        "release": null,
        "text": "The RenderingThread option was removed in v0.6.3."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3266,
+       "not_confirming": false,
+       "release": null,
+       "text": "Instant rematch was removed in v0.6.7. Room matches now end on the game's own result screen."
       },
       {
        "cards": [],
@@ -3827,7 +5011,7 @@
   }
  ],
  "stats": {
-  "verifying_open": 163
+  "verifying_open": 162
  },
  "types": {
   "audio": "playable",
@@ -3836,6 +5020,7 @@
   "effect": "playable",
   "freeze": "crash",
   "input": "desync",
+  "perf": "playable",
   "state": "desync",
   "verify": null,
   "visibility": "playable"
