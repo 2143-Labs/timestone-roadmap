@@ -12,7 +12,7 @@ metadata:
 spec:
   refreshInterval: 1h
   secretStoreRef:
-    name: openbao
+    name: {{ $.Values.vikunja.shareStore | default "openbao" }}
     kind: ClusterSecretStore
   target:
     name: timestone-roadmap-vikunja
