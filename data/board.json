@@ -1979,10 +1979,10 @@
    "ready": false
   }
  ],
- "exported_at": "2026-12-08T02:45Z",
+ "exported_at": "2026-12-09T07:41Z",
  "latest_release": {
-  "date": "2026-12-07",
-  "tag": "v0.6.69"
+  "date": "2026-12-08",
+  "tag": "v0.6.70"
  },
  "levels": [
   {
@@ -2040,6 +2040,7 @@
   "title": "Timestone roadmap"
  },
  "releases": [
+  "v0.6.70",
   "v0.6.69",
   "v0.6.67",
   "v0.6.12",
@@ -2088,7 +2089,7 @@
   "v0.2.7-dev-pr1",
   "v0.2.4-dev-pr1"
  ],
- "releases_etag": "W/\"7de567f69623ba9c11018d35b8c1b418f76bb59b1bb2cbd3b3ea31e11635359a\"",
+ "releases_etag": "W/\"fa4aab0164e2ca215e89c16cf7060c3ea37a7347f5f00d6864e0284f927989a4\"",
  "schema": 2,
  "sections": [
   {
@@ -4734,6 +4735,16 @@
        "not_confirming": false,
        "release": "v0.6.69",
        "text": "The crash message asks for the log in the bug-report channel, and crash reports and the memory line carry more detail"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3322,
+       "not_confirming": false,
+       "release": "v0.6.70",
+       "text": "The crash message pops up again when Windows, a driver or an overlay takes the game down, and the last crash in a match records more of what the game was doing"
       }
      ],
      "size": null,
@@ -4920,6 +4931,16 @@
        "not_confirming": false,
        "release": null,
        "text": "2026-12-07: v0.6.69: chat filter, retuned input delay, fuller crash reports"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3323,
+       "not_confirming": false,
+       "release": "v0.6.70",
+       "text": "2026-12-08: v0.6.70: the crash message comes back when another program takes the game down, and the last match crash records more"
       }
      ],
      "size": null,
