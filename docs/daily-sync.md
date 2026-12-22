@@ -90,6 +90,8 @@ kubectl --context closet-as-admin -n timestone-roadmap get pods | grep -c '2/2'
   `failed` when a phase stopped.
 - `discord_through` — last message timestamp ingested per channel (top level;
   also copied into each review entry).
+- a review entry may carry `discord_export` (for example
+  `"skipped: no readable Discord token this run"`) and `head` as the full sha.
 
 Delta:
 
@@ -284,8 +286,9 @@ For one line, in this order:
 3. `subtask` under exactly one box (the Shipped boxes are 2774–2781, Background
    2782–2783, see §A.3).
 4. Add label **57** last (a card is public the moment it has 57 and a box parent).
-5. Position in view 102: `max(position of the box's children) + 65536`; re-read
-   view 102 and assert the line sorts last inside its box.
+5. Position in view 102: `max(position of the box's children) + 65536` via
+   `do_action tasks_position_update {task, project_view_id: 102, position}`;
+   re-read view 102 and assert the line sorts last inside its box.
 6. WAL: log the create/relations/label/position under the day's `roadmap-<date>`
    week (snapshot the box if moved).
 
@@ -538,6 +541,10 @@ A resumed run starts at the first phase not marked done in `reviews[today]`.
 14. Headless `omp launch -p` needs `OMP_MCP_STARTUP_TIMEOUT_MS=8000` (or a
     longer `mcp.startupTimeoutMs`): with the 250 ms default the board MCP loads
     nothing, and `o2ctl mcp list` may still show the shared daemon's servers.
+15. Create comments through the MCP tool `tool.mcp__ai_tasks_task_comments_create`
+    (the model may see MCP tools namespaced as `ai_tasks.task.comments_create`);
+    `do_action task_comments_create` returns 500. Position changes go through
+    `do_action tasks_position_update` with `project_view_id: 102`.
 
 ## Appendix C — kernel bootstrap and helpers
 
@@ -583,6 +590,7 @@ def snap2(id, week):
     V["logw"](kind="snapshot", id=id, week=week, path=f"snapshots/{week}-{id}.json")
 
 def comment(id, header, body, week):
+    # Direct MCP tool: do_action task_comments_create returns 500.
     r = V["P"](tool.mcp__ai_tasks_task_comments_create(
         {"task": id, "comment": f"**{header}:** {body}", "format": "markdown", "i": "comment"}))
     V["logw"](kind="comment", id=id, comment_id=r.get("id"), header=header, week=week)
