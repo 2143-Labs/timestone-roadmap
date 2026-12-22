@@ -1861,7 +1861,7 @@
     {
      "done": false,
      "id": 549,
-     "needs_repro": false,
+     "needs_repro": true,
      "type": "effect"
     },
     {
@@ -1979,10 +1979,10 @@
    "ready": false
   }
  ],
- "exported_at": "2026-12-09T07:41Z",
+ "exported_at": "2026-12-22T08:23Z",
  "latest_release": {
-  "date": "2026-12-08",
-  "tag": "v0.6.70"
+  "date": "2026-12-19",
+  "tag": "v0.6.107"
  },
  "levels": [
   {
@@ -2040,6 +2040,18 @@
   "title": "Timestone roadmap"
  },
  "releases": [
+  "v0.6.107",
+  "v0.6.106",
+  "v0.6.105",
+  "v0.6.104",
+  "v0.6.103",
+  "v0.6.102",
+  "v0.6.101",
+  "v0.6.100",
+  "v0.6.99",
+  "v0.6.98",
+  "v0.6.97",
+  "v0.6.96",
   "v0.6.70",
   "v0.6.69",
   "v0.6.67",
@@ -2089,7 +2101,7 @@
   "v0.2.7-dev-pr1",
   "v0.2.4-dev-pr1"
  ],
- "releases_etag": "W/\"fa4aab0164e2ca215e89c16cf7060c3ea37a7347f5f00d6864e0284f927989a4\"",
+ "releases_etag": "W/\"0743a2e4ca18cc65b97118fb77a72fc364119a70702c5dbcfc09477a55d709f9\"",
  "schema": 2,
  "sections": [
   {
@@ -2318,7 +2330,7 @@
         },
         {
          "done": false,
-         "needs_repro": false
+         "needs_repro": true
         }
        ],
        "confirming": false,
@@ -2470,7 +2482,7 @@
         },
         {
          "done": false,
-         "needs_repro": false
+         "needs_repro": true
         }
        ],
        "confirming": false,
@@ -2575,7 +2587,7 @@
         },
         {
          "done": false,
-         "needs_repro": false
+         "needs_repro": true
         },
         {
          "done": false,
@@ -2730,7 +2742,7 @@
         },
         {
          "done": false,
-         "needs_repro": false
+         "needs_repro": true
         }
        ],
        "confirming": false,
@@ -3068,7 +3080,7 @@
        "cards": [
         {
          "done": false,
-         "needs_repro": false
+         "needs_repro": true
         }
        ],
        "confirming": false,
@@ -3163,11 +3175,11 @@
         },
         {
          "done": false,
-         "needs_repro": false
+         "needs_repro": true
         },
         {
          "done": false,
-         "needs_repro": false
+         "needs_repro": true
         }
        ],
        "confirming": false,
@@ -3190,7 +3202,7 @@
        "cards": [
         {
          "done": false,
-         "needs_repro": false
+         "needs_repro": true
         }
        ],
        "confirming": false,
@@ -3601,7 +3613,7 @@
         },
         {
          "done": false,
-         "needs_repro": false
+         "needs_repro": true
         }
        ],
        "confirming": false,
@@ -3635,7 +3647,7 @@
        "cards": [
         {
          "done": false,
-         "needs_repro": false
+         "needs_repro": true
         }
        ],
        "confirming": false,
@@ -4044,6 +4056,86 @@
        "not_confirming": false,
        "release": null,
        "text": "First working rewind"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3692,
+       "not_confirming": false,
+       "release": "v0.6.103",
+       "text": "Effects draw the same random values after a rollback, so a shot that ends with its effect ends on the same frame."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3693,
+       "not_confirming": false,
+       "release": "v0.6.103",
+       "text": "Effects the snapshot cannot hold no longer age on the replay clock, so a shot that ends with one ends on time."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3694,
+       "not_confirming": false,
+       "release": "v0.6.103",
+       "text": "Each effect now draws random values from its own seed, so a rollback no longer shifts the random stream for every later effect."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3703,
+       "not_confirming": false,
+       "release": "v0.6.104",
+       "text": "A shot that dropped its model after a snapshot gets its material table back, fixing a crash on the first restored frame."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3706,
+       "not_confirming": false,
+       "release": "v0.6.104",
+       "text": "The Resource heap is raised from 128 MB to 256 MB, so a motion list is no longer refused while memory is free."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3708,
+       "not_confirming": false,
+       "release": "v0.6.105",
+       "text": "A frame's checksum is compared only once the frames before it are settled, so a game in sync is no longer called a desync."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3711,
+       "not_confirming": false,
+       "release": "v0.6.105",
+       "text": "A shot adopts a unit only if the registry knows it, fixing a crash from reading reused memory."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3714,
+       "not_confirming": false,
+       "release": "v0.6.107",
+       "text": "A shot keeps a hit-history target only if the registry knows the unit, fixing a crash from reading reused memory."
       }
      ],
      "size": null,
@@ -4162,6 +4254,156 @@
        "not_confirming": false,
        "release": "v0.6.69",
        "text": "Automatic input delay is one step lower, with none under 50 ms ping; a late input also replays the earlier frames it disproves"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3670,
+       "not_confirming": false,
+       "release": "v0.6.96",
+       "text": "A DirectInput controller such as a PS4 pad without Steam Input, pulled out and plugged in again, is found without restarting the game."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3672,
+       "not_confirming": false,
+       "release": "v0.6.98",
+       "text": "Guesses made during intro frames are no longer counted as rollbacks, removing false reports of the 8-frame rollback limit."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3674,
+       "not_confirming": false,
+       "release": "v0.6.100",
+       "text": "Automatic input delay is raised by one frame."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3681,
+       "not_confirming": false,
+       "release": "v0.6.101",
+       "text": "Netplay sends one input packet a frame instead of two, resending only while the game is held up."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3682,
+       "not_confirming": false,
+       "release": "v0.6.101",
+       "text": "A tap made during a network freeze is kept for only 200 ms, so taps from the freeze no longer all land on one frame."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3687,
+       "not_confirming": false,
+       "release": "v0.6.102",
+       "text": "DirectInput D-pad taps made between two reads are kept instead of lost."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3696,
+       "not_confirming": false,
+       "release": "v0.6.104",
+       "text": "Netplay builds the view for 16:9 so an oddly shaped window plays the same game, and camera shake isolation is installed again."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3698,
+       "not_confirming": false,
+       "release": "v0.6.104",
+       "text": "A tap right after the same button's release is ignored, so a switch bounce is not shown as a press."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3699,
+       "not_confirming": false,
+       "release": "v0.6.104",
+       "text": "A left stick flick between two reads is kept, and a DirectInput pad that duplicates an XInput one is left out."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3700,
+       "not_confirming": false,
+       "release": "v0.6.104",
+       "text": "Local input is read once a frame at the game's network input read, so a frame with no character read no longer queues a blank."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3701,
+       "not_confirming": false,
+       "release": "v0.6.104",
+       "text": "Keyboard input is read after the keyboard's move, so keys are no longer a frame late."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3707,
+       "not_confirming": false,
+       "release": "v0.6.105",
+       "text": "The controller is read before the frame-start correction, so a correction no longer makes the input read late."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3712,
+       "not_confirming": false,
+       "release": "v0.6.106",
+       "text": "The mod calls Steam's callbacks only when the game has not for 250 ms, so frames no longer start late."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3715,
+       "not_confirming": false,
+       "release": "v0.6.107",
+       "text": "No new spectator links open after exit has closed them, fixing a crash as the game shuts Steam down."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3716,
+       "not_confirming": false,
+       "release": "v0.6.107",
+       "text": "The opponent's input is checked a second time again, fixing a skipped check on every frame of a fight."
       }
      ],
      "size": null,
@@ -4335,6 +4577,66 @@
        "not_confirming": false,
        "release": "v0.6.69",
        "text": "Steam's text filter on other players' names, lobby names and chat, with a Chat Filter setting"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3673,
+       "not_confirming": false,
+       "release": "v0.6.100",
+       "text": "The lobby warns when Steam Input is on, and looks for a controller again when Steam sees one the game missed."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3688,
+       "not_confirming": false,
+       "release": "v0.6.102",
+       "text": "A PREFERRED DELAY setting chooses where the pre-match delay pick starts, and the two sides no longer share one delay."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3689,
+       "not_confirming": false,
+       "release": "v0.6.102",
+       "text": "An ALLOW HOTKEYS setting lets the host allow F11, character select and the delay keys in friends-only or private lobbies."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3690,
+       "not_confirming": false,
+       "release": "v0.6.102",
+       "text": "A WACKY TEAMS setting adds None and Galactus to character select and lets a character be picked more than once in friends-only and private lobbies."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3705,
+       "not_confirming": false,
+       "release": "v0.6.104",
+       "text": "The lobby list sorts lowest ping first and keeps the cursor on its lobby when it re-sorts."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3713,
+       "not_confirming": false,
+       "release": "v0.6.106",
+       "text": "In the lobby settings, Friends only is green and private is yellow, as in the room header."
       }
      ],
      "size": null,
@@ -4413,6 +4715,26 @@
        "not_confirming": false,
        "release": "v0.6.0",
        "text": "Watch matches live, and join mid-match"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3675,
+       "not_confirming": false,
+       "release": "v0.6.100",
+       "text": "Spectators see the current set score during the mid-match character select."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3676,
+       "not_confirming": false,
+       "release": "v0.6.100",
+       "text": "Spectators connect only to the player they watch, instead of opening links to both players and dialing back to the sender."
       }
      ],
      "size": null,
@@ -4667,6 +4989,106 @@
        "not_confirming": false,
        "release": "v0.6.69",
        "text": "After a launch that never reached the menu, the next start checks for a newer release first and offers it"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3671,
+       "not_confirming": false,
+       "release": "v0.6.97",
+       "text": "Stage and character loading is several times faster under D3D9Ex, as model conversion no longer reads vertices back from the graphics card."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3683,
+       "not_confirming": false,
+       "release": "v0.6.101",
+       "text": "Closing the game window after a disconnect, or clicking close a second time while it shuts down, no longer crashes."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3686,
+       "not_confirming": false,
+       "release": "v0.6.102",
+       "text": "Integrated-graphics machines no longer drop frames."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3695,
+       "not_confirming": false,
+       "release": "v0.6.103",
+       "text": "Vsync is off by default in the launcher settings, and the setting is saved fresh so an old choice is not carried over."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3697,
+       "not_confirming": false,
+       "release": "v0.6.104",
+       "text": "The renderer rebuilds once per display mode change instead of every frame."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3702,
+       "not_confirming": false,
+       "release": "v0.6.104",
+       "text": "Every Steam socket is closed before the game shuts Steam down, fixing a crash on exit."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3704,
+       "not_confirming": false,
+       "release": "v0.6.104",
+       "text": "Closing the game with the Gallery open no longer crashes, as units are now deleted before the game's systems shut down."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3709,
+       "not_confirming": false,
+       "release": "v0.6.105",
+       "text": "The overlay drops its last draw list when device objects are released, fixing a crash in the renderer."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3710,
+       "not_confirming": false,
+       "release": "v0.6.105",
+       "text": "Only one Steam shutdown runs at a time, fixing a crash when the game closes."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3717,
+       "not_confirming": false,
+       "release": "v0.6.107",
+       "text": "The game's window thread sleeps when it has no UI work, cutting idle CPU use from 100% to 2% on one core."
       }
      ],
      "size": null,
@@ -4745,6 +5167,76 @@
        "not_confirming": false,
        "release": "v0.6.70",
        "text": "The crash message pops up again when Windows, a driver or an overlay takes the game down, and the last crash in a match records more of what the game was doing"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3677,
+       "not_confirming": false,
+       "release": "v0.6.100",
+       "text": "Crash reports include the bytes at the faulting instruction, and the log records the graphics driver version and processor signature and microcode."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3678,
+       "not_confirming": false,
+       "release": "v0.6.100",
+       "text": "Log and crash report copies remove player and lobby names, Steam and lobby IDs, personal folders and IP addresses; controller and graphics adapter names stay."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3679,
+       "not_confirming": false,
+       "release": "v0.6.100",
+       "text": "The Esc menu has a Send Log to Developer button, usable once every 30 seconds, and a crash dialog asks whether to send the sanitized report."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3680,
+       "not_confirming": false,
+       "release": "v0.6.100",
+       "text": "The lobby asks once about sending logs; a SETTINGS option sends the sanitized log on exit and a crash report without asking; closing waits at most 5 seconds."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3684,
+       "not_confirming": false,
+       "release": "v0.6.101",
+       "text": "With automatic log uploads on, the replay of a desynced game is sent when the game closes, with player names blanked."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3685,
+       "not_confirming": false,
+       "release": "v0.6.101",
+       "text": "Crash reports include the processor line and each heap's memory in use, peak and capacity."
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3691,
+       "not_confirming": false,
+       "release": "v0.6.103",
+       "text": "The replay of a crashed online game is uploaded with the crash log, with player names blanked."
       }
      ],
      "size": null,
@@ -4941,6 +5433,126 @@
        "not_confirming": false,
        "release": "v0.6.70",
        "text": "2026-12-08: v0.6.70: the crash message comes back when another program takes the game down, and the last match crash records more"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3718,
+       "not_confirming": false,
+       "release": "v0.6.96",
+       "text": "2026-12-10: v0.6.96: DirectInput controller reconnects without a restart"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3719,
+       "not_confirming": false,
+       "release": "v0.6.97",
+       "text": "2026-12-10: v0.6.97: faster D3D9Ex stage and character loading"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3720,
+       "not_confirming": false,
+       "release": "v0.6.98",
+       "text": "2026-12-11: v0.6.98: intro-frame rollback counts corrected"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3721,
+       "not_confirming": false,
+       "release": "v0.6.99",
+       "text": "2026-12-11: v0.6.99"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3722,
+       "not_confirming": false,
+       "release": "v0.6.100",
+       "text": "2026-12-13: v0.6.100: sanitized log uploads, lobby controller help and spectator fixes"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3723,
+       "not_confirming": false,
+       "release": "v0.6.101",
+       "text": "2026-12-14: v0.6.101: one input packet a frame, desync replay uploads and window-close crash fixes"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3724,
+       "not_confirming": false,
+       "release": "v0.6.102",
+       "text": "2026-12-15: v0.6.102: preferred delay, lobby hotkeys and D-pad input fixes"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3725,
+       "not_confirming": false,
+       "release": "v0.6.103",
+       "text": "2026-12-16: v0.6.103: crashed-game replay upload and effect randomness fixes"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3726,
+       "not_confirming": false,
+       "release": "v0.6.104",
+       "text": "2026-12-17: v0.6.104: lobby ping sorting, input latch fixes and crash fixes"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3727,
+       "not_confirming": false,
+       "release": "v0.6.105",
+       "text": "2026-12-18: v0.6.105: checksum timing, early input reads and crash fixes"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3728,
+       "not_confirming": false,
+       "release": "v0.6.106",
+       "text": "2026-12-18: v0.6.106: Steam callback timing and lobby type colors"
+      },
+      {
+       "cards": [],
+       "confirming": false,
+       "date": null,
+       "done": false,
+       "id": 3729,
+       "not_confirming": false,
+       "release": "v0.6.107",
+       "text": "2026-12-19: v0.6.107: spectator link shutdown and window thread power fixes"
       }
      ],
      "size": null,
@@ -5032,7 +5644,7 @@
   }
  ],
  "stats": {
-  "verifying_open": 162
+  "verifying_open": 177
  },
  "types": {
   "audio": "playable",
