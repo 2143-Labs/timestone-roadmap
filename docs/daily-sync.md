@@ -346,7 +346,10 @@ Hard gates — a channel that fails either is not applied:
   everything else→315.
 - Feature request → comment on the matching card, or a new card under 324
   (in-game), 317 (matchmaking), 316 (spectating/replays), 325 (launcher/installer)
-  or 318 (mods), `**Type:** feature`, labels 9+15.
+  or 318 (mods), `**Type:** feature`, labels 9+15. When the parent is a character
+  card, write `**Type:** -` instead: the page counts only the types listed on its
+  Types card (`audio crash desync effect freeze input perf state verify
+  visibility`) and otherwise warns `unknown issue type 'feature'`.
 - Status talk in #dev → comment only. Never move a line between Now/Next/Later on
   it; list it in the report as a proposal.
 - Developer work, verification chores and triage outcomes (`test`, `research`,
