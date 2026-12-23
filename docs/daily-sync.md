@@ -468,7 +468,26 @@ Stop at the first failing gate. Then, in this order:
 
 A resumed run starts at the first phase not marked done in `reviews[today]`.
 
-## 13. Human re-entry points (the daily run never does these)
+## 13. Hosting and scheduling
+
+The job runs on the office machine (24/7, user systemd with `Linger=yes`),
+where every input lives: the three repos, `/run/agenix/omp-mcp` (board MCP) and
+`ntfy-topic-url`, `gh` auth, the `closet-as-admin` kubeconfig and nix.
+
+- **Timer**: `agent-roadmap-daily.timer` runs `scripts/daily-sync.sh` daily at
+  09:10 local (`systemd-run --user --on-calendar="*-*-* 09:10:00"
+  --unit=agent-roadmap-daily …`). It is a transient unit and vanishes on reboot;
+  a home-manager `systemd.user.timers` entry in dotfiles is the durable form.
+- **Lock and logs**: the launcher's `flock` on
+  `~/.local/state/timestone-daily-sync/lock` makes a second run exit 0; one log
+  per run in `…/timestone-daily-sync/logs/` (last 30 kept).
+- **Not Temporal**: a Temporal worker would still have to live on office for
+  the repos, secrets, kubeconfig and MCP, and the runner already keeps its own
+  WAL (`created.jsonl`, snapshots, backups). Temporal earns its keep when several
+  automations want one run-history UI or approval signals; because the launcher
+  is a single script, wrapping it in one Temporal activity is a later change.
+
+## 14. Human re-entry points (the daily run never does these)
 
 - `~/repos/UMVC3Rollback` checkout/branch changes (never by the agent).
 - Merging the baked-copy PR (`H2` in the sync plan): the owner says "merge".
