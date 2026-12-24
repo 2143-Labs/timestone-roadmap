@@ -62,7 +62,11 @@ git -C ~/repos/UMVC3Rollback fetch upstream --tags
 python3 validate.py all | tail -1          # exit 0; record the exact line
 cd ~/repos/timestone-roadmap
 git fetch origin
-gh auth status --hostname github.com       # exit 0
+# forge CLI follows origin: git.2143.me is Forgejo (fj); a github.com origin would use gh
+case "$(git remote get-url origin)" in
+  *git.2143.me*) fj auth list | grep -q git.2143.me ;;   # exit 0
+  *)             gh auth status --hostname github.com ;;  # exit 0
+esac
 kubectl --context closet-as-admin -n timestone-roadmap get pods | grep -c '2/2'
 ```
 
@@ -439,9 +443,14 @@ python3 tools/build.py && python3 -m unittest tools/test_build.py
 ```
 
 Never write `/data/board.json` from outside the pod. Commit `data/board.json` and
-`site/index.html`, push, open the PR (not draft), and **do not merge**. Report the
-PR number. If the build fails on a forbidden-word line, fix the line's text and
-rebuild; if `test_build.py` fails, stop and report.
+`site/index.html`, push, open the PR, and **do not merge**. Report the PR number.
+The repo lives on `git.2143.me` (Forgejo) — push and open the PR there with `fj`
+(`fj pr create "<title>" --head <branch> --base main --body "<body>"`, never a
+`WIP: ` title prefix: on Forgejo that marks a draft; find the number with
+`fj pr search "<title>"` or `fj pr view <n>`). Only if `origin` is `github.com`
+use `gh pr create`; never push or open PRs on GitHub for these repos. If the
+build fails on a forbidden-word line, fix the line's text and rebuild; if
+`test_build.py` fails, stop and report.
 
 ## 11. Hard verification gates (all must hold before you finish)
 
@@ -451,7 +460,9 @@ rebuild; if `test_build.py` fails, stop and report.
 3. `python3 -m unittest tools/test_build.py` → OK.
 4. Within 15 minutes the refresh log shows the counts with no warning:
    `kubectl --context closet-as-admin -n timestone-roadmap logs deploy/timestone-roadmap -c refresh --tail=5`
-5. Any PR opened reports `isDraft: false` and `state: OPEN`.
+5. Any PR opened is open and not a draft: `gh pr view <n> --json isDraft,state`
+   prints `isDraft: false, state: OPEN`; on Forgejo `fj pr view <n>` shows an
+   open PR whose first line does not start with `WIP:`.
 6. `git -C ~/repos/UMVC3Rollback status -sb` unchanged (still only the upstream
    tracking line; no local changes, worktrees clean).
 
@@ -475,7 +486,8 @@ A resumed run starts at the first phase not marked done in `reviews[today]`.
 
 The job runs on the office machine (24/7, user systemd with `Linger=yes`),
 where every input lives: the three repos, `/run/agenix/omp-mcp` (board MCP) and
-`ntfy-topic-url`, `gh` auth, the `closet-as-admin` kubeconfig and nix.
+`ntfy-topic-url`, forge auth (`fj` for `git.2143.me`; `gh` only for a
+`github.com` origin), the `closet-as-admin` kubeconfig and nix.
 
 - **Timer**: `agent-roadmap-daily.timer` runs `scripts/daily-sync.sh` daily at
   09:10 local (`systemd-run --user --on-calendar="*-*-* 09:10:00"
@@ -502,7 +514,9 @@ where every input lives: the three repos, `/run/agenix/omp-mcp` (board MCP) and
 
 1. **Repos.** `~/repos/UMVC3Rollback` (upstream, read-only), `~/repos/timestone_history`
    (state + tooling, not a git repo), `~/repos/timestone-roadmap` (chart, page,
-   baked copy; worktrees under `~/repos/worktrees/`).
+   baked copy; worktrees under `~/repos/worktrees/`). `timestone-roadmap`'s
+   `origin` moved to `ssh://git@git.2143.me/2143-Labs/timestone-roadmap.git`
+   (Forgejo) on 2026-12-24; push and open PRs there with `fj`, never on GitHub.
 2. **Containers.** 1148 History root · 1170 Releases · week containers
    2643 (2026-W48, W48b…), 3152 (2026-W49, W49b), 3153 (2026-W50, W50b, W50c),
    3570 (2026-W51) — read `state.json:containers` for the current mapping; a
@@ -567,6 +581,10 @@ where every input lives: the three repos, `/run/agenix/omp-mcp` (board MCP) and
     (the model may see MCP tools namespaced as `ai_tasks.task.comments_create`);
     `do_action task_comments_create` returns 500. Position changes go through
     `do_action tasks_position_update` with `project_view_id: 102`.
+16. `timestone-roadmap` moved from GitHub to `git.2143.me` on 2026-12-24: its
+    `origin` is Forgejo, so push and open PRs with `fj` (`fj pr create`,
+    `fj pr search`, `fj pr view`), never `gh` — PR numbers stayed the same.
+    Forgejo has no draft flag; a title starting with `WIP: ` is the draft.
 
 ## Appendix C — kernel bootstrap and helpers
 
