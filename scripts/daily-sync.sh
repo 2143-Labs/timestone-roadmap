@@ -55,7 +55,13 @@ cd "$REPO" || fail "cannot cd to $REPO"
 [ -d "$HOME/repos/timestone_history" ] || fail "missing ~/repos/timestone_history"
 [ -d "$HOME/repos/UMVC3Rollback" ] || fail "missing ~/repos/UMVC3Rollback"
 command -v omp >/dev/null || fail "omp not on PATH"
-command -v gh >/dev/null || fail "gh not on PATH"
+# The forge CLI follows origin: git.2143.me is Forgejo (fj); a github.com origin
+# would use gh.
+REMOTE_URL="$(git -C "$REPO" remote get-url origin 2>/dev/null || true)"
+case "$REMOTE_URL" in
+  *git.2143.me*) command -v fj >/dev/null || fail "fj not on PATH (origin $REMOTE_URL)" ;;
+  *)             command -v gh >/dev/null || fail "gh not on PATH (origin $REMOTE_URL)" ;;
+esac
 command -v kubectl >/dev/null || fail "kubectl not on PATH"
 [ -r "$HOME/.omp/agent/.mcp.json" ] || fail "omp MCP config missing: ~/.omp/agent/.mcp.json"
 
